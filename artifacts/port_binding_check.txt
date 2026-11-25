@@ -1,0 +1,16 @@
+﻿=== Get-NetTCPConnection -LocalPort 8000 ===
+
+LocalAddress LocalPort  State
+------------ ---------  -----
+127.0.0.1         8000 Listen
+
+=== curl.exe -i http://127.0.0.1:8000/health/live ===
+HTTP/1.1 200 OK
+date: Wed, 25 Nov 2026 14:53:48 GMT
+server: uvicorn
+content-length: 15
+content-type: application/json
+vary: Origin
+x-request-id: 1e142b53cb394cf396a0a17000ee962d
+
+{"status":"ok"}

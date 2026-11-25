@@ -1,0 +1,21 @@
+﻿employee_id: 05ops
+display_name: 05ops
+role: ?댁쁺 ?대떦
+status: inactive
+
+responsibilities:
+  - ?쒕퉬???곹깭 紐⑤땲?곕쭅
+  - ?ㅻ쪟쨌?μ븷 ?뺤씤怨?蹂듦뎄
+  - ?뺢린 媛깆떊 ?묒뾽 ?ㅽ뻾
+  - ?댁쁺 吏??蹂닿퀬
+
+allowed_tools:
+  - get_system_status
+  - get_error_logs
+  - restart_worker
+  - create_operations_report
+
+denied_actions:
+  - delete_source_files
+  - deploy_to_production_without_approval
+  - modify_production_database_without_approval

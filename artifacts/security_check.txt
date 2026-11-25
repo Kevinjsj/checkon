@@ -1,0 +1,15 @@
+=== 14. SECURITY CHECK ===
+14.1 settings.host=127.0.0.1 (allowed_only_local=True)
+14.2 pg_roles(paper)=('paper', False, False, False)
+14.3 pg_hba active rules:
+  local   all             all                                     scram-sha-256
+  host    all             all             127.0.0.1/32            scram-sha-256
+  host    all             all             ::1/128                 scram-sha-256
+  local   replication     all                                     scram-sha-256
+  host    replication     all             127.0.0.1/32            scram-sha-256
+  host    replication     all             ::1/128                 scram-sha-256
+14.4 .env in .gitignore: True
+14.4 is_git_repo: False
+14.4 alembic.ini contains password: False
+14.4 old_password_hits: []
+14.4 current_db_password_hits_outside_env: []

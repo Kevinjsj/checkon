@@ -1,0 +1,56 @@
+# 0~6단계 실제 상태 점검 실행 명령어 목록 (CHG-0011)
+
+1. 환경 및 도구 확인:
+   .\.venv\Scripts\python.exe --version
+   node --version
+   npm --version
+   C:\Users\Donga\pgsql\pgsql\bin\psql.exe --version
+   C:\Users\Donga\pgsql\pgsql\bin\pg_isready.exe -h 127.0.0.1 -p 5432
+   ollama --version
+   ollama list
+   ollama show qwen2.5:14b
+   docker ps
+
+2. 원본 해시 기준 저장 및 사후 검증:
+   python (ThreadPoolExecutor + hashlib.sha256) -> artifacts/raw_hash_before.csv
+   python (ThreadPoolExecutor + hashlib.sha256) -> artifacts/raw_hash_after.csv
+   Compare / exact diff check (Path, Hash)
+
+3. DB 스키마 · 인덱스 · 적재 수량 · 검색 점검:
+   psql -h 127.0.0.1 -p 5432 -U paper -d paper_company -c "\dt"
+   SELECT table_name, column_name, data_type FROM information_schema.columns WHERE ...
+   SELECT indexname, tablename FROM pg_indexes WHERE schemaname = 'public' ...
+   SELECT 'legal_documents', count(*) ... UNION ALL ...
+   SELECT source_type, count(*) FROM legal_documents GROUP BY source_type;
+   SELECT count(*) FROM search_chunks WHERE tsv @@ plainto_tsquery('simple', '약관');
+   SELECT count(*) FROM search_chunks WHERE content ILIKE '%약관%';
+   EXPLAIN ANALYZE SELECT id FROM search_chunks WHERE tsv @@ plainto_tsquery('simple', '약관') LIMIT 20;
+
+4. API · 업로드 · 멱등성 · 워커 · 삭제 전파 점검:
+   .\.venv\Scripts\uvicorn.exe paper_company.main:app --host 127.0.0.1 --port 8000
+   curl.exe -s http://127.0.0.1:8000/health/live
+   curl.exe -s http://127.0.0.1:8000/health/ready
+   curl.exe -s http://127.0.0.1:8000/api/v1/models
+   curl.exe -i -s http://127.0.0.1:8000/api/v1/analyses/not-a-uuid
+   curl.exe -X POST http://127.0.0.1:8000/api/v1/uploads -H "Idempotency-Key: verify-upload-001" -F "file=@tests/fixtures/sample.txt"
+   curl.exe -X POST http://127.0.0.1:8000/api/v1/uploads -H "Idempotency-Key: verify-idem-409" -F "file=@idem_b.txt" (409 Conflict)
+   .\.venv\Scripts\python.exe -c "from paper_company.worker.runner import process_one; process_one('verify-worker')"
+   curl.exe -s http://127.0.0.1:8000/api/v1/jobs/{job_id}
+   curl.exe -s -X DELETE http://127.0.0.1:8000/api/v1/analyses/{analysis_id}
+
+5. Qwen2.5-14B 직접 호출 및 A~D 스모크:
+   .\.venv\Scripts\python.exe -c "import httpx; r=httpx.post('http://127.0.0.1:11434/api/generate', json={'model':'qwen2.5:14b','prompt':'한국어로 짧게 인사해줘','stream':False}, timeout=120); ..."
+   .\.venv\Scripts\python.exe scripts\test_qwen14b.py
+
+6. Next.js 빌드 점검:
+   Set-Location C:\projects\paper_company\web
+   npm run typecheck
+   npm run build | Out-File -FilePath ..\artifacts\nextjs_build.log -Encoding utf8
+
+7. 보안 점검:
+   Get-NetTCPConnection -LocalPort 8000 | Select-Object LocalAddress, LocalPort, State
+   SELECT rolname, rolsuper FROM pg_roles WHERE rolname = 'paper';
+   pg_hba.conf active lines check & workspace password scan -> artifacts/security_check.txt
+
+8. 전체 테스트:
+   .\.venv\Scripts\pytest.exe -v | Out-File -FilePath artifacts\verification_test_results.txt -Encoding utf8
