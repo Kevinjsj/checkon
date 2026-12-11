@@ -1,0 +1,498 @@
+{
+  "generated_at": "2026-12-02T04:42:23.941619+00:00",
+  "scope": "S1-S29 acceptance run against paper_company_test + dev DB 5433 policies",
+  "automatic_approval": "통과",
+  "scenario_count": 29,
+  "passed_count": 29,
+  "failed_count": 0,
+  "scenarios": [
+    {
+      "id": "S1",
+      "title": "기존 S1 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "purpose_code": "common_info",
+        "role": "both",
+        "document_type_id": null,
+        "confidence": null,
+        "evidence": null,
+        "fallback_level": 3,
+        "schema_type": "common"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "기존 S2 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "after_dontknow": {
+          "purpose_code": "common_info",
+          "role": "both",
+          "document_type_id": null,
+          "confidence": null,
+          "evidence": null,
+          "fallback_level": 3,
+          "schema_type": "common"
+        },
+        "reanalysis": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "기존 S3 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "mode": "document"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "기존 S4 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "clarify": {
+          "document_type_id": [
+            "contract.lease",
+            "contract.employment",
+            "contract.loan"
+          ]
+        }
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "기존 S5 정의",
+      "input": null,
+      "expected": "재추출 없는 재매칭과 결과 관점 변경",
+      "actual": {
+        "landlord_role": "landlord",
+        "l2": true,
+        "l3_back": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "기존 S6 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "clarify_keys": [
+          "role"
+        ]
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S7",
+      "title": "기존 S7 정의",
+      "input": null,
+      "expected": "두 관점 구역과 빈 관점의 확인 사항",
+      "actual": {
+        "sections": [
+          "공통 요약",
+          "tenant",
+          "landlord",
+          "양쪽 공통 주의"
+        ]
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S8",
+      "title": "기존 S8 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "has_custom_type": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S9",
+      "title": "기존 S9 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "purpose_code": "severance",
+        "role": "both",
+        "document_type_id": null,
+        "confidence": null,
+        "evidence": null,
+        "fallback_level": 2,
+        "schema_type": "contract.employment"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S10",
+      "title": "기존 S10 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "mode": "question",
+        "unconfirmed_facts": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S11",
+      "title": "기존 S11 정의",
+      "input": null,
+      "expected": "W8 만료 배치 운영 증거",
+      "actual": {
+        "purged": 1
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S12",
+      "title": "기존 S12 정의",
+      "input": null,
+      "expected": "W8 인용 게이트 운영 시험",
+      "actual": {
+        "ok": true,
+        "blocked_num": true,
+        "blocked_ref": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S13",
+      "title": "기존 S13 정의",
+      "input": null,
+      "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+      "actual": {
+        "citations": 2,
+        "has_easylaw": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S14",
+      "title": "기존 S14 정의",
+      "input": null,
+      "expected": "한국어 스캔 이미지 입력 검증",
+      "actual": {
+        "chars": 1099,
+        "error": "ocr_low_quality"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S15",
+      "title": "질문만 입력",
+      "input": null,
+      "expected": "A 카드와 근거 인용 일치",
+      "actual": {
+        "status": "ready",
+        "grade": "A"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S16",
+      "title": "필수 사실 누락",
+      "input": null,
+      "expected": "B 카드와 비차단 되묻기",
+      "actual": {
+        "grade": "B",
+        "missing_count": 1
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S17",
+      "title": "모순 극성",
+      "input": null,
+      "expected": "카드 억제 및 사유 기록",
+      "actual": {
+        "level": "suppressed",
+        "reason": "contradicted"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S18",
+      "title": "형사 영역",
+      "input": null,
+      "expected": "예측 문구 없음, 전문가 연결, 역할 확인",
+      "actual": {
+        "v_f_blocked": true,
+        "experts": 4
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S19",
+      "title": "세금·행정",
+      "input": null,
+      "expected": "기준일과 해석 한계, 세액 계산 없음",
+      "actual": {
+        "v_j_blocked": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S20",
+      "title": "긴급 신호",
+      "input": null,
+      "expected": "최상단 배너, 비차단 분석, 연락처 상태",
+      "actual": {
+        "banner": true,
+        "experts": 4
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S21",
+      "title": "카탈로그 밖 주제",
+      "input": null,
+      "expected": "접힌 관련 규정만 표시",
+      "actual": {
+        "kinds": [
+          "related_rule"
+        ]
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S22",
+      "title": "약관 업로드",
+      "input": null,
+      "expected": "패턴 병합, 문서 위치, 사실 추출 상한",
+      "actual": {
+        "merged_count": 1
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S23",
+      "title": "역할 전환",
+      "input": null,
+      "expected": "재추출 없는 재매칭, 두 관점",
+      "actual": {
+        "facts_reused": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S24",
+      "title": "폴백 사슬",
+      "input": null,
+      "expected": "기존 경로와 일반 안내, 응답 유지",
+      "actual": {
+        "status": "unavailable"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S25",
+      "title": "플래그 off",
+      "input": null,
+      "expected": "기존 결과 회귀 없음",
+      "actual": {
+        "no_issue_cards": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S26",
+      "title": "교차 비교",
+      "input": null,
+      "expected": "비동기 결과, 스냅샷, 삭제 연쇄",
+      "actual": {
+        "crosscheck_rows": 2,
+        "snapshot_redacted": true,
+        "cascade_deleted": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S27",
+      "title": "소스 정책",
+      "input": null,
+      "expected": "PDF 비활성 시 근거 제외·강등",
+      "actual": {
+        "returned_ids": [
+          "2937"
+        ]
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S28",
+      "title": "민감 영역 보존",
+      "input": null,
+      "expected": "단축 보존과 원문 비저장",
+      "actual": {
+        "sensitive_retention_days": 7,
+        "criminal_is_sensitive": true
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    },
+    {
+      "id": "S29",
+      "title": "부하",
+      "input": null,
+      "expected": "후순위 단계 생략과 카드 응답 유지",
+      "actual": {
+        "status": "ready"
+      },
+      "verdict": "통과",
+      "evidence_paths": [
+        "research/runners/run_issue_s1_s29_suite.py",
+        "research/tests/test_issue_p4_integration.py"
+      ],
+      "executed_at": "2026-12-02T04:42:23.941619+00:00"
+    }
+  ]
+}

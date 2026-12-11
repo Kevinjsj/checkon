@@ -22,6 +22,10 @@ export interface AcceptedJobResponse {
   job_id: string;
   status: string;
   status_url: string;
+  artifact_id?: string;
+  extraction_status?: string;
+  extracted_chars?: number;
+  error_message?: string | null;
 }
 
 export interface AnalysisSummary {

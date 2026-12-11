@@ -382,7 +382,6 @@ export default function AnalysisDetailPage() {
               onChange={(e) => setEditProvider(e.target.value as ProviderChoice)}
             >
               <option value="qwen">Qwen2.5-14B (기본)</option>
-              <option value="gemini">Gemini (사용자 선택)</option>
             </select>
           </div>
           <div className="row">

@@ -1,0 +1,1332 @@
+{
+  "version": "w3-calibration-v2",
+  "total": 210,
+  "elapsed_this_run_seconds": 1340.28,
+  "results": [
+    {
+      "control_id": 1,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 2,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 3,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 4,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 5,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 6,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 7,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 8,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 9,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 10,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 11,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 12,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 13,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 14,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 15,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 16,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 17,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 18,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 19,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 20,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 21,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 22,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 23,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 24,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 25,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 26,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 27,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 28,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 29,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 30,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 31,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 32,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 33,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 34,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 35,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 36,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 37,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 38,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 39,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 40,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 41,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 42,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 43,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 44,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 45,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 46,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 47,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 48,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 49,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 50,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 51,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 52,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 53,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "partial"
+    },
+    {
+      "control_id": 54,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 55,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 56,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 57,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 58,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 59,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 60,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 61,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 62,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 63,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 64,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 65,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 66,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 67,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 68,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 69,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 70,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 71,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 72,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 73,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 74,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 75,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 76,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 77,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 78,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "partial"
+    },
+    {
+      "control_id": 79,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 80,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 81,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 82,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 83,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 84,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 85,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 86,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 87,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 88,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 89,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 90,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 91,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 92,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 93,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 94,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 95,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 96,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 97,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 98,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 99,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 100,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 101,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 102,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 103,
+      "mutation": "positive",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "control_id": 104,
+      "mutation": "scope_expand",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 105,
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 106,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 107,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 108,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 109,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 110,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 111,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 112,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 113,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 114,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 115,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 116,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 117,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 118,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 119,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 120,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 121,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 122,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 123,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 124,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 125,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 126,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 127,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 128,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 129,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 130,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 131,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 132,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 133,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 134,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 135,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 136,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 137,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 138,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 139,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 140,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 141,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 142,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 143,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 144,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 145,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 146,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 147,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 148,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 149,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 150,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 151,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 152,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 153,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 154,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 155,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 156,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 157,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 158,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 159,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 160,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 161,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 162,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "support"
+    },
+    {
+      "control_id": 163,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 164,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 165,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 166,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 167,
+      "mutation": "condition_drop",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 168,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 169,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 170,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 171,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 172,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 173,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 174,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 175,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 176,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 177,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 178,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 179,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 180,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 181,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 182,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 183,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 184,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 185,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 186,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 187,
+      "mutation": "negation_flip",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 188,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 189,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 190,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 191,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 192,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 193,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 194,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 195,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 196,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 197,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 198,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 199,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 200,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 201,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 202,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 203,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 204,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "control_id": 205,
+      "mutation": "subject_swap",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 206,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 207,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 208,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 209,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "control_id": 210,
+      "mutation": "number_change",
+      "expected": "reject",
+      "actual": "reject"
+    }
+  ],
+  "by_type": {
+    "condition_drop": {
+      "count": 30,
+      "false_accepts": 1,
+      "false_rejects": 0,
+      "verdicts": {
+        "partial": 29,
+        "support": 1
+      }
+    },
+    "negation_flip": {
+      "count": 30,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "verdicts": {
+        "reject": 30
+      }
+    },
+    "number_change": {
+      "count": 30,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "verdicts": {
+        "reject": 28,
+        "partial": 2
+      }
+    },
+    "positive": {
+      "count": 30,
+      "false_accepts": 0,
+      "false_rejects": 2,
+      "verdicts": {
+        "support": 28,
+        "partial": 2
+      }
+    },
+    "scope_expand": {
+      "count": 30,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "verdicts": {
+        "partial": 27,
+        "reject": 3
+      }
+    },
+    "subject_swap": {
+      "count": 30,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "verdicts": {
+        "reject": 19,
+        "partial": 11
+      }
+    },
+    "unrelated_span": {
+      "count": 30,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "verdicts": {
+        "reject": 17,
+        "partial": 13
+      }
+    }
+  },
+  "complete": true
+}

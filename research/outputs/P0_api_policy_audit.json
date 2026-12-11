@@ -1,0 +1,15 @@
+{
+  "api_active_documents": 5008,
+  "api_active_chunks": 9777,
+  "pdf_active_chunks": 10542,
+  "pdf_tier_below_3": 0,
+  "scope_rows": 1433340,
+  "search_chunks": 1433340,
+  "pdf_catalog_not_draft": 0,
+  "pdf_candidates_not_draft": 0,
+  "pdf_candidate_count": 6585,
+  "pdf_service_enabled": false,
+  "api_service_enabled": true,
+  "coverage_notice": "생활법령은 API 경로의 자료만 제공합니다. 현재 수집된 API 문서 5,008건의 범위에서 근거를 검색합니다.",
+  "port": 5433
+}

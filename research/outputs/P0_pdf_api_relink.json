@@ -1,0 +1,8 @@
+{
+  "candidate_count": 6585,
+  "exact_unique": 0,
+  "no_target": 6585,
+  "ambiguous": 0,
+  "applied": false,
+  "method": "exact_document_title_and_segment_heading"
+}

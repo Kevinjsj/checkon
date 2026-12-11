@@ -3,8 +3,8 @@ from logging.config import fileConfig
 from sqlalchemy import engine_from_config, pool
 from alembic import context
 
-from paper_company.db import Base, database_url
-from paper_company.models import *  # noqa: F401, F403
+from checkon.db import Base, database_url
+from checkon.models import *  # noqa: F401, F403
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

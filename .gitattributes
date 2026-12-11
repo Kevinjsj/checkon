@@ -1,0 +1,3 @@
+/db/seeds/seed_v1.1.sql -text
+/db/seeds/seed_v1.2_patch.sql -text
+/scripts/ops_apply_v12.sh text eol=lf

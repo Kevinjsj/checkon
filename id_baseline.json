@@ -1,0 +1,54 @@
+{
+  "operation": {
+    "alembic": [
+      "20261128_v12_easylaw_runs"
+    ],
+    "legal_documents": {
+      "count": 132530,
+      "max_id": 133577,
+      "id_sha256": "490ba2f1f8c2a7a17589604f700e65ee27ce9683de3a326b99e2d3bffd41a020"
+    },
+    "legal_versions": {
+      "count": 132538,
+      "max_id": 133585,
+      "id_sha256": "2a461113c3056cbf113ce34903e750de084a6beb4d036a72c683865069129b74"
+    },
+    "legal_segments": {
+      "count": 1426089,
+      "max_id": 1471350,
+      "id_sha256": "0dc3e500884306eda0c48d4acc3bfa6b7c169a146ade5b3bd79a13fad0171966"
+    },
+    "search_chunks": {
+      "count": 1426083,
+      "max_id": 1471348,
+      "id_sha256": "df2dc54003fae6ee148e915ba913c722b78e3eb1233757b2db0de4737a6281d3"
+    }
+  },
+  "development": {
+    "alembic": [
+      "20261128_v12_easylaw_runs"
+    ],
+    "legal_documents": {
+      "count": 132530,
+      "max_id": 133577,
+      "id_sha256": "490ba2f1f8c2a7a17589604f700e65ee27ce9683de3a326b99e2d3bffd41a020"
+    },
+    "legal_versions": {
+      "count": 132538,
+      "max_id": 133585,
+      "id_sha256": "2a461113c3056cbf113ce34903e750de084a6beb4d036a72c683865069129b74"
+    },
+    "legal_segments": {
+      "count": 1426089,
+      "max_id": 1471350,
+      "id_sha256": "0dc3e500884306eda0c48d4acc3bfa6b7c169a146ade5b3bd79a13fad0171966"
+    },
+    "search_chunks": {
+      "count": 1426083,
+      "max_id": 1471348,
+      "id_sha256": "df2dc54003fae6ee148e915ba913c722b78e3eb1233757b2db0de4737a6281d3"
+    }
+  },
+  "matches": true,
+  "backup_sha256": "cd62d611112cb90dafacdc839029b5ca89f1c1ac686bcbff8787e62fc0eef505"
+}

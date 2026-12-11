@@ -1,0 +1,28 @@
+{
+  "version": "v2",
+  "status": "agent_proxy_reviewed",
+  "records": 150,
+  "sha256": "e4d1de70f566fb15ccc48860a90c28f3896ee91018ed2333efd625f892982cf5",
+  "prompt_version": "v2-first-person-style-1",
+  "machine_review_count": 150,
+  "machine_match_count": 86,
+  "machine_review_sha256": "2780019bb70581b076b7fe4487a05ed24151084707b7c43c0dd6de80a4573ab0",
+  "reviewed_by": "agent_proxy_review:2026-11-30",
+  "reviewed_at": "2026-11-30T02:34:49.227458+00:00",
+  "accepted_count": 59,
+  "rejected_count": 27,
+  "accepted_by_domain": {
+    "admin": 6,
+    "civil": 10,
+    "consumer": 5,
+    "criminal": 4,
+    "family": 7,
+    "finance": 6,
+    "labor": 6,
+    "other": 2,
+    "real_estate": 7,
+    "tax": 6
+  },
+  "labels_sha256": "e31c6c37e4a52d3bf6bc9f32f60af9682e056a3551d2477644ab14dc05b002c6",
+  "human_review_sha256": "48cfb459634a2352370e975c6ae0e521e6c9de7174f8f5d7eeac10b8beabd29e"
+}

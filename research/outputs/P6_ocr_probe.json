@@ -1,0 +1,15 @@
+{
+  "sample_path": "C:\\Users\\Donga\\Downloads\\sample_scan_contract.pdf",
+  "pdf_pages": 1,
+  "ocr_status": "partial",
+  "ocr_error": "ocr_low_quality",
+  "recognized_chars": 1178,
+  "recognized_sha256": "f78fcc55df64d1d7de8041e6c00a394f2f5765451f905c7ef33580497fc8469a",
+  "w4_low_quality_probe": {
+    "sentence_id": 17,
+    "value_kind": "quantity",
+    "native_certainty": "stated",
+    "ocr_certainty": "inferred"
+  },
+  "source_text_saved": false
+}

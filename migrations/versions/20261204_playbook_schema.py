@@ -1,0 +1,182 @@
+"""Add hierarchical contract/terms taxonomy, standard_templates, standard_slots, and playbook_rules tables."""
+from __future__ import annotations
+
+import json
+from alembic import op
+
+revision = "20261204_playbook_schema"
+down_revision = "20261204_service_notice"
+branch_labels = None
+depends_on = None
+
+
+def _j(value: object) -> str:
+    return json.dumps(value, ensure_ascii=False).replace("'", "''")
+
+
+def upgrade() -> None:
+    # 1. Link roots cleanly to 'common' so ancestry resolution covers common -> root -> family -> profile
+    op.execute("UPDATE document_types SET parent_code = 'common' WHERE code = 'contract' AND parent_code IS NULL")
+
+    # 2. Expand document_types with full Korean statutory & commercial standard families + key profiles
+    doc_types = [
+        ("terms", "약관", "common", "consumer", {"provider": "consumer", "consumer": "provider"}, 0.25),
+        ("contract.lease.housing", "주택 임대차계약서", "contract.lease", "tenant", {"landlord": "tenant", "tenant": "landlord"}, 0.25),
+        ("contract.lease.commercial", "상가건물 임대차계약서", "contract.lease", "tenant", {"landlord": "tenant", "tenant": "landlord"}, 0.30),
+        ("contract.franchise_agency", "가맹·대리점 거래계약서", "contract", "contractor", {"client": "contractor", "contractor": "client"}, 0.35),
+        ("contract.ip_creative", "저작권·콘텐츠·출판 계약서", "contract", "contractor", {"client": "contractor", "contractor": "client"}, 0.35),
+        ("contract.invest_partner", "투자·동업·주주간 계약서", "contract", "both", {"discloser": "recipient", "recipient": "discloser"}, 0.35),
+        ("contract.settlement", "화해·합의·임치 계약서", "contract", "both", {"buyer": "seller", "seller": "buyer"}, 0.35),
+        ("contract.custom", "기타·비전형 계약서", "contract", "both", {"provider": "consumer", "consumer": "provider"}, 0.25),
+        ("terms.consumer_life", "생활·여가·상조 표준약관", "terms", "consumer", {"provider": "consumer", "consumer": "provider"}, 0.35),
+        ("terms.custom", "기타·신규 서비스 약관", "terms", "consumer", {"provider": "consumer", "consumer": "provider"}, 0.25),
+    ]
+    for code, name, parent, def_role, opp, thr in doc_types:
+        safe_name = name.replace("'", "''")
+        op.execute(f"""
+            INSERT INTO document_types (code, name, parent_code, default_role, opposite_role, confidence_threshold)
+            VALUES ('{code}', '{safe_name}', '{parent}', '{def_role}', '{_j(opp)}'::jsonb, {thr})
+            ON CONFLICT (code) DO UPDATE
+            SET name = EXCLUDED.name,
+                parent_code = EXCLUDED.parent_code,
+                default_role = EXCLUDED.default_role,
+                opposite_role = EXCLUDED.opposite_role,
+                confidence_threshold = EXCLUDED.confidence_threshold
+        """)
+
+    # Also align terms.service and terms.insurance under 'terms' root
+    op.execute("UPDATE document_types SET parent_code = 'terms' WHERE code IN ('terms.service', 'terms.insurance')")
+
+    # Add classification signals for newly added families/profiles
+    new_signals = [
+        ("contract.lease.housing", "title", "주택 전세계약서", 2.8),
+        ("contract.lease.housing", "title", "주택임대차", 2.6),
+        ("contract.lease.housing", "keyword", "전입신고", 1.8),
+        ("contract.lease.housing", "keyword", "확정일자", 1.8),
+        ("contract.lease.housing", "keyword", "주택임대차보호법", 1.8),
+        ("contract.lease.commercial", "title", "상가건물 임대차", 2.8),
+        ("contract.lease.commercial", "keyword", "권리금", 2.0),
+        ("contract.lease.commercial", "keyword", "상가건물 임대차보호법", 1.8),
+        ("contract.franchise_agency", "title", "가맹계약서", 2.6),
+        ("contract.franchise_agency", "title", "대리점 거래계약서", 2.6),
+        ("contract.franchise_agency", "keyword", "가맹금", 1.8),
+        ("contract.franchise_agency", "keyword", "영업지역", 1.6),
+        ("contract.ip_creative", "title", "저작재산권", 2.4),
+        ("contract.ip_creative", "title", "출판계약서", 2.4),
+        ("contract.ip_creative", "keyword", "인세", 1.6),
+        ("contract.ip_creative", "keyword", "전속계약", 1.6),
+        ("contract.invest_partner", "title", "투자계약서", 2.6),
+        ("contract.invest_partner", "title", "주주간계약서", 2.6),
+        ("contract.invest_partner", "keyword", "상환전환우선주", 1.8),
+        ("contract.invest_partner", "keyword", "이익분배", 1.4),
+        ("contract.settlement", "title", "합의서", 2.4),
+        ("contract.settlement", "title", "화해계약", 2.4),
+        ("terms.consumer_life", "title", "예식장", 2.0),
+        ("terms.consumer_life", "title", "체력단련장", 2.0),
+        ("terms.consumer_life", "keyword", "상조", 1.8),
+    ]
+    vals = ",\n".join(f"('{dt}', '{st}', '{sv}', {w})" for dt, st, sv, w in new_signals)
+    op.execute(f"""
+        INSERT INTO document_type_signals (document_type_id, signal_type, signal_value, weight)
+        VALUES {vals}
+        ON CONFLICT (document_type_id, signal_type, signal_value) DO UPDATE SET weight = EXCLUDED.weight
+    """)
+
+    # 3. Create standard_templates
+    op.execute("""
+        CREATE TABLE IF NOT EXISTS standard_templates (
+            id                  BIGINT GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+            code                VARCHAR(120) NOT NULL UNIQUE,
+            document_type_id    TEXT NOT NULL REFERENCES document_types(code),
+            title               VARCHAR(200) NOT NULL,
+            issuing_authority   VARCHAR(120) NOT NULL,
+            legal_basis_statute TEXT,
+            standard_version    VARCHAR(64),
+            source_url          TEXT,
+            standard_sections   JSONB NOT NULL DEFAULT '[]'::jsonb,
+            is_active           BOOLEAN NOT NULL DEFAULT true,
+            created_at          TIMESTAMPTZ NOT NULL DEFAULT now(),
+            updated_at          TIMESTAMPTZ NOT NULL DEFAULT now()
+        )
+    """)
+    op.execute("CREATE INDEX IF NOT EXISTS ix_standard_templates_document_type_id ON standard_templates(document_type_id)")
+
+    # 4. Create standard_slots
+    op.execute("""
+        CREATE TABLE IF NOT EXISTS standard_slots (
+            id                         BIGINT GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+            document_type_id           TEXT NOT NULL REFERENCES document_types(code),
+            slot_key                   VARCHAR(64) NOT NULL,
+            label_ko                   VARCHAR(120) NOT NULL,
+            importance                 VARCHAR(32) NOT NULL DEFAULT 'essential_trade',
+            expected_rule              TEXT NOT NULL,
+            example_text               TEXT,
+            missing_alert_ko           TEXT,
+            fallback_supplement_clause TEXT,
+            priority_roles             JSONB NOT NULL DEFAULT '["both"]'::jsonb,
+            extract_patterns           JSONB NOT NULL DEFAULT '[]'::jsonb,
+            exclude_pattern            TEXT,
+            display_order              INTEGER NOT NULL DEFAULT 100,
+            is_active                  BOOLEAN NOT NULL DEFAULT true,
+            UNIQUE (document_type_id, slot_key)
+        )
+    """)
+    op.execute("CREATE INDEX IF NOT EXISTS ix_standard_slots_document_type_id ON standard_slots(document_type_id)")
+
+    # 5. Create playbook_rules
+    op.execute("""
+        CREATE TABLE IF NOT EXISTS playbook_rules (
+            id                       BIGINT GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+            code                     VARCHAR(120) NOT NULL UNIQUE,
+            document_type_id         TEXT NOT NULL REFERENCES document_types(code),
+            applies_to_role          VARCHAR(32) NOT NULL DEFAULT 'both',
+            section_category         VARCHAR(64) NOT NULL DEFAULT 'special',
+            menu_label               VARCHAR(64) NOT NULL,
+            topic_title              VARCHAR(200) NOT NULL,
+            severity                 VARCHAR(16) NOT NULL DEFAULT 'warn',
+            standard_baseline        TEXT NOT NULL,
+            legal_tolerance_json     JSONB NOT NULL DEFAULT '{}'::jsonb,
+            redline_criteria         TEXT NOT NULL,
+            contradiction_check_hint TEXT,
+            action_title             TEXT NOT NULL,
+            reason_ko                TEXT NOT NULL,
+            recommended_clause       TEXT NOT NULL,
+            fallback_regex           TEXT,
+            priority                 INTEGER NOT NULL DEFAULT 100,
+            is_active                BOOLEAN NOT NULL DEFAULT true,
+            updated_at               TIMESTAMPTZ NOT NULL DEFAULT now()
+        )
+    """)
+    op.execute("CREATE INDEX IF NOT EXISTS ix_playbook_rules_document_type_id ON playbook_rules(document_type_id)")
+
+    # 6. Create playbook_rule_legal_refs
+    op.execute("""
+        CREATE TABLE IF NOT EXISTS playbook_rule_legal_refs (
+            id                 BIGINT GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+            playbook_rule_id   BIGINT NOT NULL REFERENCES playbook_rules(id) ON DELETE CASCADE,
+            legal_document_id  BIGINT REFERENCES legal_documents(id),
+            legal_segment_id   BIGINT REFERENCES legal_segments(id),
+            statute_label      VARCHAR(200) NOT NULL,
+            ref_role           VARCHAR(32) NOT NULL DEFAULT 'mandatory_statute',
+            display_order      INTEGER NOT NULL DEFAULT 1,
+            UNIQUE (playbook_rule_id, statute_label, ref_role)
+        )
+    """)
+    op.execute("CREATE INDEX IF NOT EXISTS ix_playbook_rule_legal_refs_rule_id ON playbook_rule_legal_refs(playbook_rule_id)")
+
+    # 7. Extend contract_clause_reviews with audit tracking columns
+    op.execute("ALTER TABLE contract_clause_reviews ADD COLUMN IF NOT EXISTS playbook_rule_id BIGINT REFERENCES playbook_rules(id)")
+    op.execute("ALTER TABLE contract_clause_reviews ADD COLUMN IF NOT EXISTS finding_origin VARCHAR(32)")
+    op.execute("ALTER TABLE contract_clause_reviews ADD COLUMN IF NOT EXISTS tolerance_violation JSONB")
+    op.execute("ALTER TABLE contract_clause_reviews ADD COLUMN IF NOT EXISTS contradicts_clause_index INTEGER")
+
+
+def downgrade() -> None:
+    op.execute("ALTER TABLE contract_clause_reviews DROP COLUMN IF EXISTS contradicts_clause_index")
+    op.execute("ALTER TABLE contract_clause_reviews DROP COLUMN IF EXISTS tolerance_violation")
+    op.execute("ALTER TABLE contract_clause_reviews DROP COLUMN IF EXISTS finding_origin")
+    op.execute("ALTER TABLE contract_clause_reviews DROP COLUMN IF EXISTS playbook_rule_id")
+    op.execute("DROP TABLE IF EXISTS playbook_rule_legal_refs")
+    op.execute("DROP TABLE IF EXISTS playbook_rules")
+    op.execute("DROP TABLE IF EXISTS standard_slots")
+    op.execute("DROP TABLE IF EXISTS standard_templates")

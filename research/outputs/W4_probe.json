@@ -1,0 +1,33 @@
+[
+  {
+    "sample": "short",
+    "facts": 1,
+    "domains": [
+      "real_estate"
+    ],
+    "notes": [],
+    "elapsed_seconds": 9.26,
+    "spans_valid": true
+  },
+  {
+    "sample": "chat",
+    "facts": 2,
+    "domains": [
+      "consumer",
+      "finance"
+    ],
+    "notes": [],
+    "elapsed_seconds": 28.8,
+    "spans_valid": true
+  },
+  {
+    "sample": "ocr",
+    "facts": 1,
+    "domains": [
+      "finance"
+    ],
+    "notes": [],
+    "elapsed_seconds": 8.41,
+    "spans_valid": true
+  }
+]

@@ -5,7 +5,7 @@ import pathlib
 import subprocess
 import sys
 
-PROJECT_ROOT = pathlib.Path(r"C:\projects\paper_company")
+PROJECT_ROOT = pathlib.Path(r"C:\projects\checkon")
 PG_BIN = pathlib.Path(r"C:\Users\Donga\pgsql\pgsql\bin")
 PSQL = PG_BIN / "psql.exe"
 ALEMBIC = PROJECT_ROOT / ".venv" / "Scripts" / "alembic.exe"

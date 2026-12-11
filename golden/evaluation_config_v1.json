@@ -1,0 +1,20 @@
+{
+  "version": "evaluation-config-v1",
+  "unit": "law_article",
+  "hard_gates": {
+    "citation_violations": 0,
+    "unsupported_numbers": 0,
+    "no_response": 0,
+    "legal_raw_hash_changes": 0
+  },
+  "baseline_metrics": [
+    "recall",
+    "precision_A",
+    "normal_alert_rate",
+    "normal_any_alert_rate",
+    "fact_recall",
+    "fact_precision",
+    "domain_accuracy"
+  ],
+  "baseline_metrics_are_pass_fail_gates": false
+}

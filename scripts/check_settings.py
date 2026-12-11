@@ -7,7 +7,7 @@ from pydantic import ValidationError
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from paper_company.settings import ENV_FILE, PROJECT_ROOT, get_settings
+from checkon.settings import ENV_FILE, PROJECT_ROOT, get_settings
 
 
 def main() -> int:

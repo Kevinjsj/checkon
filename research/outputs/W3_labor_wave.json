@@ -1,0 +1,10 @@
+{
+  "port": 5433,
+  "domain": "labor",
+  "evaluated": 100,
+  "counts": {
+    "pass": 100
+  },
+  "promoted": 0,
+  "scope": "bounded E1 validation wave; no E2/E3 or auto promotion"
+}

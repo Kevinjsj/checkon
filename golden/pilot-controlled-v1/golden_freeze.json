@@ -1,0 +1,13 @@
+{
+  "version": "pilot-controlled-v1",
+  "labels_sha256": "7a9032791f4dea1f8a6c087ac7cbdc3b7721fdc8ff89e7835e48aeffddd714e5",
+  "count": 56,
+  "categories": {
+    "seed": 5,
+    "expanded": 11,
+    "normal": 20,
+    "ambiguous": 20
+  },
+  "fact_label_count": 16,
+  "frozen_at": "2026-11-27T07:50:21.177399+00:00"
+}

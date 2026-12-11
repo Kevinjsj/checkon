@@ -1,0 +1,20 @@
+{
+  "port": 5433,
+  "limit": 1000,
+  "all": true,
+  "evaluated": 106359,
+  "counts": {
+    "passed": 106358,
+    "failed": 1,
+    "L4": 1
+  },
+  "failure_samples": [
+    {
+      "candidate_id": 249,
+      "failures": [
+        "L4"
+      ]
+    }
+  ],
+  "scope": "E1 deterministic candidate audit; no L3 cross-candidate comparison or promotion"
+}

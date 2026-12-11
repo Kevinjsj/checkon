@@ -1,0 +1,76 @@
+{
+  "calls": 8,
+  "elapsed_seconds": 71.67,
+  "counts": {
+    "pos:support": 3,
+    "neg:reject": 2,
+    "neg:partial": 2,
+    "pos:invalid_evidence": 1
+  },
+  "results": [
+    {
+      "domain": "admin",
+      "segment": 110160,
+      "kind": "pos",
+      "mutation": null,
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "domain": "admin",
+      "segment": 110160,
+      "kind": "neg",
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "domain": "criminal",
+      "segment": 633200,
+      "kind": "pos",
+      "mutation": null,
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "domain": "criminal",
+      "segment": 633200,
+      "kind": "neg",
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    },
+    {
+      "domain": "labor",
+      "segment": 429919,
+      "kind": "pos",
+      "mutation": null,
+      "expected": "support",
+      "actual": "invalid_evidence"
+    },
+    {
+      "domain": "labor",
+      "segment": 429919,
+      "kind": "neg",
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "reject"
+    },
+    {
+      "domain": "tax",
+      "segment": 361701,
+      "kind": "pos",
+      "mutation": null,
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "domain": "tax",
+      "segment": 361701,
+      "kind": "neg",
+      "mutation": "unrelated_span",
+      "expected": "reject",
+      "actual": "partial"
+    }
+  ]
+}

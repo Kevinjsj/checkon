@@ -1,0 +1,22 @@
+{
+  "port": 5433,
+  "count": 210,
+  "counts": {
+    "condition_drop:total": 30,
+    "condition_drop:correct": 30,
+    "negation_flip:total": 30,
+    "negation_flip:correct": 30,
+    "number_change:total": 30,
+    "number_change:correct": 30,
+    "positive:total": 30,
+    "positive:correct": 30,
+    "scope_expand:total": 30,
+    "scope_expand:correct": 30,
+    "subject_swap:total": 30,
+    "subject_swap:correct": 30,
+    "unrelated_span:total": 30,
+    "unrelated_span:correct": 30
+  },
+  "errors": [],
+  "scope": "E1 exact quotation provenance only; not E2/E3 entailment"
+}

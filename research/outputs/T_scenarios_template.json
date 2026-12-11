@@ -1,0 +1,292 @@
+[
+  {
+    "id": "S1",
+    "title": "기존 S1 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S2",
+    "title": "기존 S2 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S3",
+    "title": "기존 S3 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S4",
+    "title": "기존 S4 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S5",
+    "title": "기존 S5 정의",
+    "input": null,
+    "expected": "재추출 없는 재매칭과 결과 관점 변경",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S6",
+    "title": "기존 S6 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S7",
+    "title": "기존 S7 정의",
+    "input": null,
+    "expected": "두 관점 구역과 빈 관점의 확인 사항",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S8",
+    "title": "기존 S8 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S9",
+    "title": "기존 S9 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S10",
+    "title": "기존 S10 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S11",
+    "title": "기존 S11 정의",
+    "input": null,
+    "expected": "W8 만료 배치 운영 증거",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S12",
+    "title": "기존 S12 정의",
+    "input": null,
+    "expected": "W8 인용 게이트 운영 시험",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S13",
+    "title": "기존 S13 정의",
+    "input": null,
+    "expected": "docs/final_verification_report.md 및 기존 시나리오 정의 참조",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S14",
+    "title": "기존 S14 정의",
+    "input": null,
+    "expected": "한국어 스캔 이미지 입력 검증",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S15",
+    "title": "질문만 입력",
+    "input": null,
+    "expected": "A 카드와 근거 인용 일치",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S16",
+    "title": "필수 사실 누락",
+    "input": null,
+    "expected": "B 카드와 비차단 되묻기",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S17",
+    "title": "모순 극성",
+    "input": null,
+    "expected": "카드 억제 및 사유 기록",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S18",
+    "title": "형사 영역",
+    "input": null,
+    "expected": "예측 문구 없음, 전문가 연결, 역할 확인",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S19",
+    "title": "세금·행정",
+    "input": null,
+    "expected": "기준일과 해석 한계, 세액 계산 없음",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S20",
+    "title": "긴급 신호",
+    "input": null,
+    "expected": "최상단 배너, 비차단 분석, 연락처 상태",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S21",
+    "title": "카탈로그 밖 주제",
+    "input": null,
+    "expected": "접힌 관련 규정만 표시",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S22",
+    "title": "약관 업로드",
+    "input": null,
+    "expected": "패턴 병합, 문서 위치, 사실 추출 상한",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S23",
+    "title": "역할 전환",
+    "input": null,
+    "expected": "재추출 없는 재매칭, 두 관점",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S24",
+    "title": "폴백 사슬",
+    "input": null,
+    "expected": "기존 경로와 일반 안내, 응답 유지",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S25",
+    "title": "플래그 off",
+    "input": null,
+    "expected": "기존 결과 회귀 없음",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S26",
+    "title": "교차 비교",
+    "input": null,
+    "expected": "비동기 결과, 스냅샷, 삭제 연쇄",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S27",
+    "title": "소스 정책",
+    "input": null,
+    "expected": "PDF 비활성 시 근거 제외·강등",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S28",
+    "title": "민감 영역 보존",
+    "input": null,
+    "expected": "단축 보존과 원문 비저장",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  },
+  {
+    "id": "S29",
+    "title": "부하",
+    "input": null,
+    "expected": "후순위 단계 생략과 카드 응답 유지",
+    "actual": null,
+    "verdict": null,
+    "evidence_paths": [],
+    "executed_at": null
+  }
+]

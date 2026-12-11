@@ -1,0 +1,37 @@
+{
+  "port": 5433,
+  "candidate_status": {
+    "checked": 99367,
+    "promoted": 6992
+  },
+  "verifier_versions": [
+    {
+      "version": "w10-e1-hybrid-v1",
+      "status": "enabled"
+    },
+    {
+      "version": "w3-calibration-v1",
+      "status": "pending"
+    },
+    {
+      "version": "w3-calibration-v2",
+      "status": "pending"
+    }
+  ],
+  "catalog_status": {
+    "auto_verified": 6992,
+    "approved": 12
+  },
+  "verified_log_count": 7112,
+  "audit_count": 537,
+  "configured_parameters": [
+    "catalog_wave_order",
+    "law_rule_severity_map",
+    "verify_tuning_max_rounds"
+  ],
+  "bad_scope": 0,
+  "duplicate_primary_segment": 0,
+  "promotion_allowed": true,
+  "blockers": [],
+  "note": "E1 law_rule + reviewed T1 wave enabled; E2/E3 easylaw/prec remain draft."
+}

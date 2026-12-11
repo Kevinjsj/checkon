@@ -15,6 +15,9 @@ web/.next/
 dist/
 build/
 logs/
+tmp/
+output/
+/backups/
 data/
 artifacts/*.csv
 artifacts/*.sql
